@@ -1,0 +1,29 @@
+# Online Aarti (ऑनलाइन आरती)
+# Official Website: https://onlineaarti.me/
+
+User-agent: *
+Allow: /
+Disallow: /stats/
+Disallow: /status/
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /stats/
+Disallow: /status/
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$
+Allow: /*.ico$
+Allow: /*.webp$
+
+User-agent: Bingbot
+Allow: /
+Disallow: /stats/
+Disallow: /status/
+
+# Canonical Sitemap
+Sitemap: https://onlineaarti.me/sitemap.xml

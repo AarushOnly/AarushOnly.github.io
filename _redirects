@@ -1,0 +1,5 @@
+# Cloudflare Pages Edge Permanent Redirects (301)
+/virtual-aarti   https://onlineaarti.me/aarti-sangrah/  301
+/virtual-aarti/  https://onlineaarti.me/aarti-sangrah/  301
+/status          https://onlineaarti.me/stats/          301
+/status/         https://onlineaarti.me/stats/          301
